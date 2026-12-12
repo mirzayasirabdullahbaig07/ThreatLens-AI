@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#FFF8F9"/><stop offset="1" stop-color="#FFE1E7"/></linearGradient>
+<linearGradient id="L" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E11D48"/><stop offset="1" stop-color="#9F1239"/></linearGradient>
+<linearGradient id="T" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E11D48"/><stop offset="1" stop-color="#9F1239"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#BE123C" opacity=".18"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect x="560" width="720" height="420" fill="url(#fade)"/></mask>
+<filter id="sh" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#9F1239" flood-opacity=".18"/></filter>
+<filter id="sm" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#111827" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1280" height="420" fill="url(#bg)"/>
+<rect x="560" width="720" height="420" fill="url(#dots)" mask="url(#m)"/>
+<path d="M1010 40l160 58v110c0 90-68 150-160 180-92-30-160-90-160-180V98z" fill="#BE123C" opacity=".05"/>
+
+<g transform="translate(60 38)"><rect width="46" height="46" rx="13" fill="url(#L)"/><path d="M23 9l13 5v10c0 8-5.500 13-13 16-7.500-3-13-8-13-16V14z" fill="#fff"/><path d="M17 23l5 5 9-10" fill="none" stroke="#BE123C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="22" font-size="20" font-weight="800" fill="#111827">ThreatLens <tspan fill="#BE123C">AI</tspan></text><text x="60" y="40" font-size="12" fill="#6B7280">Investigate · Analyze · Stay safe</text></g>
+<text x="60" y="150" font-size="58" font-weight="800" fill="#111827" letter-spacing="-1.6">Investigate before</text>
+<text x="60" y="213" font-size="58" font-weight="800" fill="url(#T)" letter-spacing="-1.6">you click or open.</text>
+<text x="60" y="251" font-size="16.5" fill="#4B5563">AI-powered investigation of suspicious links and documents,</text>
+<text x="60" y="273" font-size="16.5" fill="#4B5563">with the evidence behind every risk score.</text>
+<rect x="60" y="294" width="76" height="30" rx="15" fill="#fff" stroke="#F0C6D0"/><text x="98" y="314" font-size="12.5" font-weight="600" fill="#9F1239" text-anchor="middle">Python</text><rect x="144.4" y="294" width="102" height="30" rx="15" fill="#fff" stroke="#F0C6D0"/><text x="195" y="314" font-size="12.5" font-weight="600" fill="#9F1239" text-anchor="middle">Streamlit</text><rect x="254.0" y="294" width="85" height="30" rx="15" fill="#fff" stroke="#F0C6D0"/><text x="296" y="314" font-size="12.5" font-weight="600" fill="#9F1239" text-anchor="middle">Groq AI</text><rect x="346.8" y="294" width="110" height="30" rx="15" fill="#fff" stroke="#F0C6D0"/><text x="402" y="314" font-size="12.5" font-weight="600" fill="#9F1239" text-anchor="middle">VirusTotal</text><rect x="464.8" y="294" width="127" height="30" rx="15" fill="#fff" stroke="#F0C6D0"/><text x="528" y="314" font-size="12.5" font-weight="600" fill="#9F1239" text-anchor="middle">PDF and DOCX</text>
+<g font-size="11" font-weight="700" fill="#fff" text-anchor="middle"><circle cx="76" cy="372" r="16" fill="#BE123C" stroke="#fff" stroke-width="3"/><text x="76" y="376">MY</text>
+<circle cx="104" cy="372" r="16" fill="#7C3AED" stroke="#fff" stroke-width="3"/><text x="104" y="376">HM</text></g>
+<text x="132" y="369" font-size="13" font-weight="600" fill="#111827">Mirza Yasir Abdullah Baig · Hamna Munir</text>
+<text x="132" y="387" font-size="11.5" fill="#9CA3AF">Agent Stack 48 AI Agents Hackathon</text>
+
+<rect x="738" y="58" width="496" height="346" rx="20" fill="#fff" opacity=".6" stroke="#F3C6D0"/>
+<g filter="url(#sh)"><rect x="690" y="36" width="510" height="348" rx="20" fill="#fff"/></g>
+<circle cx="714" cy="62" r="5" fill="#FB7185"/><circle cx="732" cy="62" r="5" fill="#FBBF24"/><circle cx="750" cy="62" r="5" fill="#4ADE80"/>
+<text x="1176" y="66" font-size="11" fill="#9CA3AF" text-anchor="end">Illustrative example</text>
+<rect x="714" y="80" width="462" height="68" rx="14" fill="#FFF1F2"/>
+<circle cx="752" cy="114" r="22" fill="none" stroke="#FBD5DD" stroke-width="6"/>
+<circle cx="752" cy="114" r="22" fill="none" stroke="#BE123C" stroke-width="6" stroke-linecap="round" stroke-dasharray="117.5 138.2" transform="rotate(-90 752 114)"/>
+<text x="752" y="119" font-size="14" font-weight="800" fill="#BE123C" text-anchor="middle">85</text>
+<text x="792" y="106" font-size="19" font-weight="800" fill="#BE123C">High Risk</text>
+<text x="792" y="128" font-size="11.5" font-family="monospace" fill="#6B7280">hxxp://user@192[.]168[.]1[.]5/login</text>
+<text x="1162" y="119" font-size="11" fill="#9CA3AF" text-anchor="end">rule-based score</text>
+<text x="714" y="192" font-size="13" fill="#4B5563">IP address instead of domain</text><rect x="900" y="183" width="220" height="7" rx="3.5" fill="#F3F4F6"/><rect x="900" y="183" width="220" height="7" rx="3.5" fill="#BE123C" opacity="1.00"/><text x="1176" y="192" font-size="13" font-weight="700" fill="#111827" text-anchor="end">+30</text><text x="714" y="223" font-size="13" fill="#4B5563">User info in URL</text><rect x="900" y="214" width="220" height="7" rx="3.5" fill="#F3F4F6"/><rect x="900" y="214" width="220" height="7" rx="3.5" fill="#BE123C" opacity="1.00"/><text x="1176" y="223" font-size="13" font-weight="700" fill="#111827" text-anchor="end">+30</text><text x="714" y="254" font-size="13" fill="#4B5563">No HTTPS</text><rect x="900" y="245" width="220" height="7" rx="3.5" fill="#F3F4F6"/><rect x="900" y="245" width="110" height="7" rx="3.5" fill="#BE123C" opacity="0.75"/><text x="1176" y="254" font-size="13" font-weight="700" fill="#111827" text-anchor="end">+15</text><text x="714" y="285" font-size="13" fill="#4B5563">Credential-related words</text><rect x="900" y="276" width="220" height="7" rx="3.5" fill="#F3F4F6"/><rect x="900" y="276" width="73" height="7" rx="3.5" fill="#BE123C" opacity="0.67"/><text x="1176" y="285" font-size="13" font-weight="700" fill="#111827" text-anchor="end">+10</text>
+<path d="M714 304H1176" stroke="#F3F4F6"/>
+<circle cx="760" cy="334" r="18" fill="#EFF6FF"/><circle cx="760" cy="334" r="6" fill="#3B82F6"/><text x="760" y="370" font-size="12" fill="#4B5563" text-anchor="middle">Input</text><path d="M788 334H850" stroke="#D1D5DB" stroke-width="1.5"/><path d="M845 329l5 5-5 5" fill="none" stroke="#D1D5DB" stroke-width="1.5"/><circle cx="878" cy="334" r="18" fill="#FFF1F2"/><circle cx="878" cy="334" r="6" fill="#BE123C"/><text x="878" y="370" font-size="12" fill="#4B5563" text-anchor="middle">Rules</text><path d="M906 334H968" stroke="#D1D5DB" stroke-width="1.5"/><path d="M963 329l5 5-5 5" fill="none" stroke="#D1D5DB" stroke-width="1.5"/><circle cx="996" cy="334" r="18" fill="#F5F3FF"/><circle cx="996" cy="334" r="6" fill="#7C3AED"/><text x="996" y="370" font-size="12" fill="#4B5563" text-anchor="middle">AI agent</text><path d="M1024 334H1086" stroke="#D1D5DB" stroke-width="1.5"/><path d="M1081 329l5 5-5 5" fill="none" stroke="#D1D5DB" stroke-width="1.5"/><circle cx="1114" cy="334" r="18" fill="#ECFDF5"/><circle cx="1114" cy="334" r="6" fill="#16A34A"/><text x="1114" y="370" font-size="12" fill="#4B5563" text-anchor="middle">Report</text>
+
+<g filter="url(#sm)"><rect x="1010" y="14" width="176" height="34" rx="17" fill="#fff"/></g>
+<circle cx="1030" cy="31" r="9" fill="#16A34A"/><path d="M1025.500 31l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1046" y="36" font-size="12.5" font-weight="700" fill="#111827">Evidence-based</text>
+<g filter="url(#sm)"><rect x="560" y="186" width="140" height="38" rx="19" fill="#fff"/></g>
+<path d="M0-8L2.400-2.400 8 0 2.400 2.400 0 8-2.400 2.400-8 0-2.400-2.400z" fill="#BE123C" transform="translate(582 205)"/>
+<text x="598" y="210" font-size="12.5" font-weight="700" fill="#111827">AI explanation</text>
+</svg>
